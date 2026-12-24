@@ -1,4 +1,4 @@
-{% set version = "7.2.0" %}
+{% set version = "7.3.0" %}
 
 package:
   name: plotly
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/plotly/plotly-{{ version }}.tar.gz
-  sha256: 0c8299da0556ba9bf18d157f23982d189b627492a6c3cafba9d010b1b6ccb746
+  sha256: 5e7383be226e870a05d0fded519221073d4c28576fe798cf9b8dd209150924d6
 
 build:
   number: 0
